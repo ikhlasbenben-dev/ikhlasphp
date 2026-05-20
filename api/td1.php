@@ -6,24 +6,11 @@
     <title>Document</title>
 </head>
 <body>
-<?php
-function triangle($a){
-for($i=1;$i<=$a;$i++){
-for($j=$i;$j<=$a;$j++){
-      echo("&nbsp;&nbsp");
+    <?php
+$tab = [10, 20, 30, 40, 50];
+for ($i = 0; $i < count($tab); $i++) {
+ echo $tab[$i] . "<br>";
 }
-for($p=1;$p<=(2*$i-1);$p++){
-    echo"*";
-}
-echo"<br>";
-    
-}
-  
-}
-triangle(6)
-
-
-?>
-    
+?> 
 </body>
 </html>
