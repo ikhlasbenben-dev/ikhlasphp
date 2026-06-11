@@ -508,184 +508,129 @@
 
 $ateliers = [
 
-    [
-
-        "title"=>"Atelier1",
-
-        "desc"=>"",
-
-        "links"=>[
-
-            ["code"=>"exercice1.php","pdf"=>"Rapport ex1.pdf"],
-
-            ["code"=>"exercice2.php","pdf"=>"Rapport ex2.pdf"],
-
-            ["code"=>"td1.php","pdf"=>"Rapport td1.pdf"],
-
-            ["code"=>"td2.php","pdf"=>"Rapport td2.pdf"],
-
-            ["code"=>"td3.php","pdf"=>"Rapport td3.pdf"],
-
-            ["code"=>"td4.php","pdf"=>"Rapport td4.pdf"],
-
-            ["code"=>"td5.php","pdf"=>"Rapport td5.pdf"],
-
-            ["code"=>"td6.php","pdf"=>"Rapport td6.pdf"],
-
-            ["code"=>"td7.php","pdf"=>"Rapport td7.pdf"],
-
-            ["code"=>"td8.php","pdf"=>"Rapport td8.pdf"],
-
-            ["code"=>"td9.php","pdf"=>"Rapport td9.pdf"],
-
-            ["code"=>"td10.php","pdf"=>"Rapport td10 .pdf"],
-
-            ["code"=>"td11.php","pdf"=>"Rapport td11.pdf"],
-
-            ["code"=>"td12.php","pdf"=>"Rapport td12.pdf"],
-
-            ["code"=>"td13.php","pdf"=>"Rapport td13.pdf"]
-
-        ]
-
-    ],
-
-    [
-
-        "title"=>"Atelier 2",
-
-        "desc"=>"",
-
-        "links"=>[
-
-        ["code"=>"exercice3.php","pdf"=>"Rapport ex3.pdf"],
-
-        ["code"=>"exercice4.php","pdf"=>"Rapport ex4.pdf"],
-        ]
-    
-    ],
-    [
-
-        "title"=>"Atelier 3",
-
-        "desc"=>"",
-
-        "links"=>[
-
-        ["code"=>"exercice5.php","pdf"=>"Rapport ex5.pdf"],
-
-        ["code"=>"exercice6.php","pdf"=>"Rapport ex6.pdf"],
-        ]
-
-    ],
-
-    [
-
-        "title"=>"Atelier 4",
-
-        "desc"=>"",
-
-        "code"=>"",
-
-        "pdf"=>"Rapport ex5.pdf"
-
-    ],
-
-    [
-
-        "title"=>"Atelier 5",
-
-        "desc"=>"",
-
-        "code"=>"exercice6.php",
-
-        "pdf"=>"Rapport ex6.pdf"
-
-    ],
-
-    [
-
-        "title"=>"Atelier 6",
-
-        "desc"=>"",
-
-        "code"=>"exercice7.php",
-
-        "pdf"=>"Rapport ex7.pdf"
-
-    ],
-
-    [
-
-        "title"=>"Atelier 7",
-
-        "desc"=>"",
-
-        "code"=>"exercice8.php",
-
-        "pdf"=>"Rapport ex8.pdf"
-
-    ],
-
-    [
-
-        "title"=>"Atelier 8",
-
-        "desc"=>"",
-
-        "code"=>"exercice9.php",
-
-        "pdf"=>"Rapport ex9.pdf"
-
-    ],
-
-    [
-
-        "title"=>"Atelier 9",
-
-        "desc"=>"",
-
-        "code"=>"exercice10.php",
-
-        "pdf"=>"Rapport ex10.pdf"
-
-    ],
-
-    [
-
-        "title"=>"Atelier 10",
-
-        "desc"=>"",
-
-        "code"=>"exercice11.php",
-
-        "pdf"=>"Rapport ex11.pdf"
-
-    ],
-
-    [
-
-        "title"=>"Monprojet",
-
-        "desc"=>"Développement d'une boutique de luxe (Coolbags).",
-
-        "code"=>"https://github.com/ikhlasbenben-dev/store.git",
-
-        "pdf"=>"monprojet.pdf"
-
-    ],
-
-    [
-
-        "title"=>"Atelier 11",
-
-        "desc"=>"",
-
-        "code"=>"atelier11.php",
-
-        "pdf"=>"atelier11.pdf"
-
+[
+    "title"=>"Atelier 1",
+    "desc"=>"",
+    "links"=>[
+        ["code"=>"exercice1.php","pdf"=>"Rapport ex1.pdf"],
+        ["code"=>"exercice2.php","pdf"=>"Rapport ex2.pdf"],
+        ["code"=>"td1.php","pdf"=>"Rapport td1.pdf"],
+        ["code"=>"td2.php","pdf"=>"Rapport td2.pdf"],
+        ["code"=>"td3.php","pdf"=>"Rapport td3.pdf"],
+        ["code"=>"td4.php","pdf"=>"Rapport td4.pdf"],
+        ["code"=>"td5.php","pdf"=>"Rapport td5.pdf"],
+        ["code"=>"td6.php","pdf"=>"Rapport td6.pdf"],
+        ["code"=>"td7.php","pdf"=>"Rapport td7.pdf"],
+        ["code"=>"td8.php","pdf"=>"Rapport td8.pdf"],
+        ["code"=>"td9.php","pdf"=>"Rapport td9.pdf"],
+        ["code"=>"td10.php","pdf"=>"Rapport td10.pdf"],
+        ["code"=>"td11.php","pdf"=>"Rapport td11.pdf"],
+        ["code"=>"td12.php","pdf"=>"Rapport td12.pdf"],
+        ["code"=>"td13.php","pdf"=>"Rapport td13.pdf"]
     ]
+],
+
+[
+    "title"=>"Atelier 2",
+    "desc"=>"",
+    "links"=>[
+        ["code"=>"exercice3.php","pdf"=>"Rapport ex3.pdf"],
+        ["code"=>"exercice4.php","pdf"=>"Rapport ex4.pdf"]
+    ]
+],
+
+[
+    "title"=>"Atelier 3",
+    "desc"=>"",
+    "links"=>[
+        ["code"=>"exercice5.php","pdf"=>"Rapport ex5.pdf"],
+        ["code"=>"exercice6.php","pdf"=>"Rapport ex6.pdf"]
+    ]
+],
+
+[
+    "title"=>"Atelier 4",
+    "desc"=>"",
+    "code"=>"https://github.com/ikhlasbenben-dev/ateliiier44.git",
+    "pdf"=>"Rapport ex5.pdf"
+],
+
+[
+    "title"=>"Atelier 5",
+    "desc"=>"",
+    "code"=>"https://github.com/ikhlasbenben-dev/atelier55.git",
+    "pdf"=>"Rapport ex6.pdf"
+],
+
+[
+    "title"=>"Atelier 6",
+    "desc"=>"",
+    "code"=>"exercice7.php",
+    "pdf"=>"Rapport ex7.pdf"
+],
+
+[
+    "title"=>"Atelier 7",
+    "desc"=>"",
+    "code"=>"https://github.com/ikhlasbenben-dev/ttt.git",
+    "pdf"=>"Rapport ex8.pdf"
+],
+
+[
+    "title"=>"Atelier 8",
+    "desc"=>"",
+    "code"=>"https://github.com/ikhlasbenben-dev/mmmm.git",
+    "pdf"=>"Rapport ex9.pdf"
+],
+
+[
+    "title"=>"Atelier 9",
+    "desc"=>"",
+    "code"=>"https://github.com/ikhlasbenben-dev/ooo.git",
+    "pdf"=>"Rapport ex10.pdf"
+],
+
+[
+    "title"=>"Atelier 10",
+    "desc"=>"",
+    "code"=>"https://github.com/ikhlasbenben-dev/ooo.git",
+    "pdf"=>"Rapport ex11.pdf"
+],
+
+[
+    "title"=>"Mon projet",
+    "desc"=>"Développement d'une boutique de luxe (Coolbags).",
+    "code"=>"https://github.com/ikhlasbenben-dev/store.git",
+    "pdf"=>"monprojet.pdf"
+],
+
+[
+    "title"=>"Atelier 11",
+    "desc"=>"",
+    "code"=>"https://github.com/ikhlasbenben-dev/ooo.git",
+    "pdf"=>"atelier11.pdf"
+],
+
+[
+    "title"=>"Atelier 12",
+    "desc"=>"",
+    "code"=>"https://github.com/ikhlasbenben-dev/ooo.git",
+    "pdf"=>"atelier12.pdf"
+],
+
+[
+    "title"=>"Atelier 13",
+    "desc"=>"",
+    "code"=>"https://github.com/ikhlasbenben-dev/ooo.git",
+    "pdf"=>"atelier13.pdf"
+],
+
+[
+    "title"=>"Atelier 14",
+    "desc"=>"",
+    "code"=>"https://github.com/ikhlasbenben-dev/ooo.git",
+    "pdf"=>"atelier14.pdf"
+]
 
 ];
 
